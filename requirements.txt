@@ -1,5 +1,9 @@
 streamlit
 torch
 torchvision
-numpy
 Pillow
+numpy
+scikit-image
+opencv-python-headless
+svgwrite
+streamlit-drawable-canvas
